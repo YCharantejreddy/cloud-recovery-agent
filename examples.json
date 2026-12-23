@@ -1,0 +1,48 @@
+{
+  "Healthy host": {
+    "checkpoint": "healthy",
+    "state": "healthy",
+    "trace": [
+      "Checked demo-01"
+    ],
+    "same_on_retry": true,
+    "operations": 0
+  },
+  "Approval pending": {
+    "checkpoint": "pending",
+    "state": "pending",
+    "trace": [
+      "Checked demo-02",
+      "Awaiting operator approval"
+    ],
+    "same_on_retry": true,
+    "operations": 0
+  },
+  "Approved recovery": {
+    "checkpoint": "pending",
+    "state": "recovered",
+    "trace": [
+      "Checked demo-03",
+      "Awaiting operator approval",
+      "Operator approved",
+      "snapshot",
+      "reboot",
+      "verify"
+    ],
+    "same_on_retry": true,
+    "operations": 3
+  },
+  "Recovery failed": {
+    "checkpoint": "pending",
+    "state": "escalated",
+    "trace": [
+      "Checked demo-04",
+      "Awaiting operator approval",
+      "Operator approved",
+      "reboot",
+      "verify"
+    ],
+    "same_on_retry": true,
+    "operations": 2
+  }
+}
